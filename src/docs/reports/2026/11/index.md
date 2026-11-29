@@ -22,3 +22,11 @@ contributors:
 ## Work Package 3 — Modernization of Core Feature
 
 ## Work Package 4 — Documentation
+
+- type: IMPROVEMENT
+  text: Write article about false statement "Maven is slow"
+  link: https://github.com/support-and-care/doc-for-maven/pull/32
+
+- type: IMPROVEMENT
+  text: Set up blog for articles about false statements about Maven
+  link: https://github.com/support-and-care/doc-for-maven/pull/33
