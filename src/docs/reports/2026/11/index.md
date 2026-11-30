@@ -21,6 +21,15 @@ contributors:
 
 ## Work Package 3 — Modernization of Core Feature
 
+- type: IMPROVEMENT
+  test: Analysis of aggregation support in Maven
+  link: https://github.com/grobmeier/maven-aggregator-lab
+  analysis: https://grobmeier.github.io/maven-aggregator-lab/
+  
+- type: IMPROVEMENT
+  test: Improving aggregation support
+  link: https://github.com/grobmeier/maven/tree/prototype/reactor-aggregation-team
+
 ## Work Package 4 — Documentation
 
 - type: IMPROVEMENT
