@@ -16,8 +16,8 @@ contributors:
 ## Work Package 2 — Maintenance
 
 - type: MAINTENANCE
-  text: TBD
-  link: 
+  text: Prepare for Release of Maven Surefire 3.7.0 (using Junit platform only) to fix related issues
+  link: related work issues and pull request links [https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-6551558117](https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-7277949434)
 
 ## Work Package 3 — Modernization of Core Feature
 
