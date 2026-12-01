@@ -19,16 +19,15 @@ contributors:
   text: Prepare for Release of Maven Surefire 3.7.0 (using Junit platform only) to fix related issues
   link: related work issues and pull request links [https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-6551558117](https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-7277949434)
 
+- type: MAINTENANCE
+  text: Optimize execution when phases of same lifecycle are called
+  link: https://github.com/support-and-care/maven-support-and-care/issues/252
+
 ## Work Package 3 — Modernization of Core Feature
 
 - type: IMPROVEMENT
   test: Analysis of aggregation support in Maven
-  link: https://github.com/grobmeier/maven-aggregator-lab
-  analysis: https://grobmeier.github.io/maven-aggregator-lab/
-  
-- type: IMPROVEMENT
-  test: Improving aggregation support
-  link: https://github.com/grobmeier/maven/tree/prototype/reactor-aggregation-team
+  link: https://github.com/support-and-care/maven-support-and-care/issues/267
 
 ## Work Package 4 — Documentation
 
