@@ -10,9 +10,13 @@ contributors:
 ## Work Package 1 — Security of the Supply Chain
 
 - type: IMPROVEMENT
-  text: TBD
-  link: TBD
- 
+  text: Prepare configuration for ATR in Maven projects
+  link: https://github.com/support-and-care/maven-support-and-care/issues/256#issuecomment-7359426482
+
+- type: IMPROVEMENT
+  text: Test releases with ATR; prepare and work on a POC project with Maven for ATR releases; update release documentation for Maven projects
+  link: https://github.com/support-and-care/maven-support-and-care/issues/259#issuecomment-7359422872
+
 ## Work Package 2 — Maintenance
 
 - type: MAINTENANCE
