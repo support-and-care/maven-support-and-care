@@ -3,6 +3,7 @@ month: November
 year: 2026
 excerpt: 
 contributors:
+  - https://github.com/Mayaleeeee
 ---
 
 # November 2026
@@ -12,6 +13,10 @@ contributors:
 - type: IMPROVEMENT
   text: TBD
   link: TBD
+
+- type: IMPROVEMENT
+  text: Refine the SBOM Reporting frontend designs after team feedback; controls, states, and elevation
+  link: https://github.com/support-and-care/sbom-reporting/issues/4
  
 ## Work Package 2 — Maintenance
 
@@ -38,3 +43,7 @@ contributors:
 - type: IMPROVEMENT
   text: Set up blog for articles about false statements about Maven
   link: https://github.com/support-and-care/doc-for-maven/pull/33
+
+- type: IMPROVEMENT
+  text: Frame the design questions for the Maven Plugin Catalogue kickoff
+  link: https://github.com/support-and-care/doc-for-maven/issues/34
