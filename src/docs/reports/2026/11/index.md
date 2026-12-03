@@ -3,6 +3,12 @@ month: November
 year: 2026
 excerpt: 
 contributors:
+  - https://github.com/Ndacyayisenga-droid
+  - https://github.com/marcphilipp
+  - https://github.com/grobmeier
+  - https://github.com/olamy
+  - https://github.com/sebtiem
+  - https://github.com/slawekjaranowski
 ---
 
 # November 2026
@@ -17,6 +23,22 @@ contributors:
   text: Test releases with ATR; prepare and work on a POC project with Maven for ATR releases; update release documentation for Maven projects
   link: https://github.com/support-and-care/maven-support-and-care/issues/259#issuecomment-7359422872
 
+- type: IMPROVEMENT
+  text: Build the SBOM Reporting project detail page
+  link: https://github.com/support-and-care/sbom-reporting/pull/43
+
+- type: IMPROVEMENT
+  text: Build the SBOM Reporting artifact detail page
+  link: https://github.com/support-and-care/sbom-reporting/pull/53
+
+- type: IMPROVEMENT
+  text: Fix SBOM uploads to Dependency-Track by pointing the build workflow at the new API server and stop one failing project from cancelling all other SBOM jobs
+  link: https://github.com/support-and-care/maven-sbom-deployment-workflow/pull/20
+
+- type: IMPROVEMENT
+  text: Build SBOMs only for Maven projects and retry transient Maven Central errors in the SBOM deployment workflow
+  link: https://github.com/support-and-care/maven-sbom-deployment-workflow/pull/21
+
 ## Work Package 2 — Maintenance
 
 - type: MAINTENANCE
@@ -30,7 +52,7 @@ contributors:
 ## Work Package 3 — Modernization of Core Feature
 
 - type: IMPROVEMENT
-  test: Analysis of aggregation support in Maven
+  text: Analysis of aggregation support in Maven
   link: https://github.com/support-and-care/maven-support-and-care/issues/267
 
 ## Work Package 4 — Documentation
@@ -42,3 +64,7 @@ contributors:
 - type: IMPROVEMENT
   text: Set up blog for articles about false statements about Maven
   link: https://github.com/support-and-care/doc-for-maven/pull/33
+
+- type: IMPROVEMENT
+  text: Add an "Edit this page" button to every page of the Maven documentation site
+  link: https://github.com/support-and-care/doc-for-maven/pull/30
