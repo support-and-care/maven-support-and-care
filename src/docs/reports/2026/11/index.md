@@ -3,6 +3,7 @@ month: November
 year: 2026
 excerpt: Tested Maven releases with ATR, added detail pages to SBOM Reporting, prepared Maven Surefire 3.7.0, and started a blog debunking myths about Maven.
 contributors:
+  - https://github.com/Mayaleeeee
   - https://github.com/Ndacyayisenga-droid
   - https://github.com/marcphilipp
   - https://github.com/grobmeier
@@ -16,6 +17,9 @@ contributors:
 ## Work Package 1 — Security of the Supply Chain
 
 - type: IMPROVEMENT
+  text: Refine the SBOM Reporting frontend designs after team feedback; controls, states, and elevation
+  link: https://github.com/support-and-care/sbom-reporting/issues/4
+ 
   text: Prepare configuration for ATR in Maven projects
   link: https://github.com/support-and-care/maven-support-and-care/issues/256#issuecomment-7359426482
 
@@ -66,5 +70,6 @@ contributors:
   link: https://github.com/support-and-care/doc-for-maven/pull/33
 
 - type: IMPROVEMENT
-  text: Add an "Edit this page" button to every page of the Maven documentation site
-  link: https://github.com/support-and-care/doc-for-maven/pull/30
+  text: Frame the design questions for the Maven Plugin Catalogue kickoff
+  link: https://github.com/support-and-care/doc-for-maven/issues/34
+
