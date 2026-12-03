@@ -3,6 +3,7 @@ month: November
 year: 2026
 excerpt: Tested Maven releases with ATR, added detail pages to SBOM Reporting, prepared Maven Surefire 3.7.0, and started a blog debunking myths about Maven.
 contributors:
+  - https://github.com/Bukama
   - https://github.com/Mayaleeeee
   - https://github.com/Ndacyayisenga-droid
   - https://github.com/marcphilipp
@@ -61,15 +62,23 @@ contributors:
 
 ## Work Package 4 — Documentation
 
-- type: IMPROVEMENT
-  text: Write article about false statement "Maven is slow"
-  link: https://github.com/support-and-care/doc-for-maven/pull/32
 
 - type: IMPROVEMENT
   text: Set up blog for articles about false statements about Maven
   link: https://github.com/support-and-care/doc-for-maven/pull/33
 
 - type: IMPROVEMENT
+  text: Write article about false statement "Maven is slow"
+  link: https://github.com/support-and-care/doc-for-maven/pull/32
+
+- type: IMPROVEMENT
   text: Frame the design questions for the Maven Plugin Catalogue kickoff
   link: https://github.com/support-and-care/doc-for-maven/issues/34
+  
+- type: DOCUMENTATION
+  text: Write article "False statements about Maven: Do (not) use 'mvn clean install'"
+  link: https://github.com/support-and-care/maven-support-and-care/issues/61
 
+- type: DOCUMENTATION
+  text: Write article "False statements about Maven: Maven is slow"
+  link: https://github.com/support-and-care/maven-support-and-care/issues/263
