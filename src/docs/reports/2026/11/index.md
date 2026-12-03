@@ -1,7 +1,7 @@
 ---
 month: November
 year: 2026
-excerpt: 
+excerpt: Tested Maven releases with ATR, added detail pages to SBOM Reporting, prepared Maven Surefire 3.7.0, and started a blog debunking myths about Maven.
 contributors:
   - https://github.com/Ndacyayisenga-droid
   - https://github.com/marcphilipp
@@ -43,7 +43,7 @@ contributors:
 
 - type: MAINTENANCE
   text: Prepare for Release of Maven Surefire 3.7.0 (using Junit platform only) to fix related issues
-  link: related work issues and pull request links [https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-6551558117](https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-7277949434)
+  link: https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-7277949434
 
 - type: MAINTENANCE
   text: Optimize execution when phases of same lifecycle are called
