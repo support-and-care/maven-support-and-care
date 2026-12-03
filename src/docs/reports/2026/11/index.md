@@ -11,6 +11,7 @@ contributors:
   - https://github.com/olamy
   - https://github.com/sebtiem
   - https://github.com/slawekjaranowski
+  - https://github.com/sparsick
 ---
 
 # November 2026
@@ -20,7 +21,8 @@ contributors:
 - type: IMPROVEMENT
   text: Refine the SBOM Reporting frontend designs after team feedback; controls, states, and elevation
   link: https://github.com/support-and-care/sbom-reporting/issues/4
- 
+
+- type: IMPROVEMENT
   text: Prepare configuration for ATR in Maven projects
   link: https://github.com/support-and-care/maven-support-and-care/issues/256#issuecomment-7359426482
 
@@ -62,19 +64,10 @@ contributors:
 
 ## Work Package 4 — Documentation
 
-
-- type: IMPROVEMENT
+- type: DOCUMENTATION
   text: Set up blog for articles about false statements about Maven
   link: https://github.com/support-and-care/doc-for-maven/pull/33
 
-- type: IMPROVEMENT
-  text: Write article about false statement "Maven is slow"
-  link: https://github.com/support-and-care/doc-for-maven/pull/32
-
-- type: IMPROVEMENT
-  text: Frame the design questions for the Maven Plugin Catalogue kickoff
-  link: https://github.com/support-and-care/doc-for-maven/issues/34
-  
 - type: DOCUMENTATION
   text: Write article "False statements about Maven: Do (not) use 'mvn clean install'"
   link: https://github.com/support-and-care/maven-support-and-care/issues/61
@@ -82,3 +75,7 @@ contributors:
 - type: DOCUMENTATION
   text: Write article "False statements about Maven: Maven is slow"
   link: https://github.com/support-and-care/maven-support-and-care/issues/263
+
+- type: IMPROVEMENT
+  text: Frame the design questions for the Maven Plugin Catalogue kickoff
+  link: https://github.com/support-and-care/doc-for-maven/issues/34
